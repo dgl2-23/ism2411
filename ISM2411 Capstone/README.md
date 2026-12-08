@@ -1,6 +1,4 @@
-# Retail Store Sales Analysis — ISM2411
-
-**YouTube Presentation:** ADD YOUR PUBLIC YOUTUBE VIDEO LINK HERE
+**YouTube Presentation:** https://youtu.be/OSgmq70zJZg
 
 ## Project Overview
 This project analyzes 5,000 retail sales records using Python and pandas. It examines revenue by product category, region, and month.
@@ -27,10 +25,10 @@ python capstone_retail.py
 The script cleans the dataset and generates three charts.
 
 ## Project Files
-- capstone_retail.py — Python analysis script.
-- data/ — Original and cleaned datasets.
-- charts/ — Three generated visualizations.
-- report/ — Final PDF report.
+- capstone_retail.py ï¿½ Python analysis script.
+- data/ ï¿½ Original and cleaned datasets.
+- charts/ ï¿½ Three generated visualizations.
+- report/ ï¿½ Final PDF report.
 
 ## AI Disclosure
 AI assistance was used to help develop and explain the code and organize and edit the report.
