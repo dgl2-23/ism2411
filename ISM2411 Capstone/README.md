@@ -1,3 +1,5 @@
+# Retail Store Sales Analysis ù ISM2411
+
 **YouTube Presentation:** https://youtu.be/OSgmq70zJZg
 
 ## Project Overview
@@ -25,10 +27,8 @@ python capstone_retail.py
 The script cleans the dataset and generates three charts.
 
 ## Project Files
-- capstone_retail.py ï¿½ Python analysis script.
-- data/ ï¿½ Original and cleaned datasets.
-- charts/ ï¿½ Three generated visualizations.
-- report/ ï¿½ Final PDF report.
+- capstone_retail.py ù Python analysis script.
+- data/ ù Original and cleaned datasets.
+- charts/ ù Three generated visualizations.
+- report/ ù Final PDF report.
 
-## AI Disclosure
-AI assistance was used to help develop and explain the code and organize and edit the report.
