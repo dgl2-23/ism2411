@@ -32,3 +32,6 @@ The script cleans the dataset and generates three charts.
 - charts/ ù Three generated visualizations.
 - report/ ù Final PDF report.
 
+
+## AI Disclosure
+AI assistance was used to help develop and explain the code and organize and edit the report.
