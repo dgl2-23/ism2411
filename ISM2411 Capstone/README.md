@@ -34,4 +34,6 @@ The script cleans the dataset and generates three charts.
 
 
 ## AI Disclosure
-AI assistance was used to help develop and explain the code and organize and edit the report.
+
+AI was used throughout this project to assist with Python coding, troubleshooting, data cleaning, analyzing results, and organizing the final report. I also worked through the code, reviewed the results, and completed the final deliverables.
+
